@@ -1,0 +1,15 @@
+{
+  "name": "nextday-cli",
+  "version": "0.1.0",
+  "description": "Find the next occurrence of a weekday after a given date.",
+  "type": "module",
+  "bin": {
+    "nextday": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "Ethan Bishop",
+  "license": "MIT"
+}
